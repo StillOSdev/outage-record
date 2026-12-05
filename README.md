@@ -24,7 +24,7 @@ node index.cjs --self-test               94 self-tests, 27 negative controls
 **It is not the biggest outage dataset, and it is not first.**
 [PowerOutage.us](https://poweroutage.us) has been collecting this since 2017,
 covers 900+ utilities, and sells county- and city-level history at ten-minute
-resolution. This project tracks 17 configured utilities, 16 of which read. On
+resolution. This project tracks 18 configured utilities, 17 of which read. On
 coverage and on history depth it loses, and it will keep losing.
 
 An earlier draft of this README argued that the series did not exist. That was
@@ -269,7 +269,15 @@ outage map. ComEd was recorded as an unidentified vendor because
 deployment.** So the "9 unidentified vendors" figure is partly bad URLs, and the
 one-vendor concentration finding gets *worse*, not better. PECO, BGE, Pepco, DTE,
 Eversource, FirstEnergy and We Energies are not yet re-probed against their real
-nav paths, so no platform-diversity claim is made here.
+nav paths, so no platform-diversity claim is made here. ComEd is now in the
+configured set and reads.
+
+ComEd also exposed a second trap: **its map page carries no `BOOTSTRAP_CONFIG`
+at all** - the ids are assembled at runtime - so hop 1 cannot find them and the
+adapter correctly refused rather than inventing an empty outage list. A config
+entry may pin an observed `instance_id`/`view_id`. That skips hop 1 and only
+hop 1: hops 2, 3 and 4 still run in full against the vendor's own responses, so
+a stale id fails loudly at hop 2 instead of serving a wrong number.
 
 This is a census of a candidate list, not of US utilities. The raw per-row
 result, including provenance per candidate, is in
@@ -381,8 +389,8 @@ exists to prevent.
 */5 * * * * cd /path/to/outage-record && /usr/bin/node index.cjs collect >> record/cron.log 2>&1
 ```
 
-A full pass over 17 utilities, county reports and event tiles included,
-completes in under 40 seconds on one core. Tile fetches run in one parallel
+A full pass over 18 utilities, county reports and event tiles included,
+completes in about 40 seconds on one core. Tile fetches run in one parallel
 `curl` batch for that reason: a collector slower than the feed's own generation
 period does not record a series, it records a sample.
 

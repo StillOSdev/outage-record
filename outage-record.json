@@ -102,6 +102,15 @@
       "states": "AZ",
       "adapter": "srp",
       "feed_url": "https://myaccount.srpnet.com/myaccountapi/api/outages/getall"
+    },
+    {
+      "utility": "ComEd",
+      "states": "IL",
+      "adapter": "kubra",
+      "map_url": "https://www.comed.com/outages/experiencing-an-outage/outage-map",
+      "instance_id": "0f46457f-e3ee-473c-8040-d7da9e776ccb",
+      "view_id": "2e108172-d24f-4c2b-ad49-23a3b1589688",
+      "note": "Its map page carries no BOOTSTRAP_CONFIG - the ids are assembled at runtime - so they are pinned here from an observed stormcenters/<i>/views/<v> request. Hops 2-4 still run in full; a stale id fails at hop 2."
     }
   ]
 }

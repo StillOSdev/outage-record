@@ -522,11 +522,31 @@ async function kubra(target) {
   const mapUrl = target.map_url;
   if (!mapUrl) return noInput('config entry has no map_url');
 
-  let boot;
-  try {
-    boot = parseBootstrap(httpGet(mapUrl, { accept: 'text/html,application/xhtml+xml', timeout: 25 }));
-  } catch (e) {
-    return noInput(`hop1 map page: ${e.message}`);
+  let boot = null;
+  /* HOP 1 IS SKIPPABLE, AND ONLY HOP 1.
+   *
+   * Some StormCenter deployments do not put BOOTSTRAP_CONFIG in the map page's
+   * HTML at all - the ids are assembled by script at runtime. ComEd is one:
+   * the page carries no instanceId, and the deployment is nonetheless a real
+   * StormCenter, which is why the census first recorded it as an unidentified
+   * vendor. Pinning observed ids in the config entry recovers those utilities.
+   *
+   * These are IDS, not a data path. Hops 2, 3 and 4 still run in full against
+   * the vendor's own responses, so nothing downstream is hard-coded and a
+   * stale id fails loudly at hop 2 rather than serving a wrong number. */
+  if (target.instance_id && target.view_id) {
+    boot = {
+      instanceId: target.instance_id,
+      viewId: target.view_id,
+      host: (target.host || 'https://kubra.io').replace(/\/+$/, ''),
+      bucket: (target.data_bucket || target.host || 'https://kubra.io').replace(/\/+$/, ''),
+    };
+  } else {
+    try {
+      boot = parseBootstrap(httpGet(mapUrl, { accept: 'text/html,application/xhtml+xml', timeout: 25 }));
+    } catch (e) {
+      return noInput(`hop1 map page: ${e.message}`);
+    }
   }
   if (!boot) return noInput('hop1 map page had no BOOTSTRAP_CONFIG instanceId/viewId - not a StormCenter deployment');
 
