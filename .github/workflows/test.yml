@@ -1,0 +1,59 @@
+name: test
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  # Required gate. Fully deterministic and offline: no utility feed can make
+  # this job red, and no utility feed can make it green either. The five
+  # negative controls inside the self-test are the tamper gate - each one
+  # builds a real signed chain, breaks it a different way, and the test fails
+  # if verify ACCEPTS the broken chain.
+  selftest:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        node: ['18', '20', '22']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node }}
+      - name: no dependencies
+        run: test ! -f package-lock.json && test ! -d node_modules && echo "zero dependencies confirmed"
+      - name: self-test
+        run: node index.cjs --self-test
+      - name: census probe self-test
+        run: node census/probe.cjs --self-test
+      - name: the published census carries its own denominator caveat
+        run: node -e "const s=require('./census/vendor-census.json').summary; if(!/not a census/.test(s.caveat)) {console.error('the census artifact lost its caveat'); process.exit(1)} console.log(s.kubra_of_readable+' kubra of readable, caveat intact')"
+
+  # Live collection against real utility feeds, plus a tamper test on the log
+  # it actually produces. Informational: a utility WAF blocking GitHub's egress
+  # is not a defect in this tool, so it must not be able to turn the build red.
+  # It still reports, because a silent skip would hide a real break in the
+  # four-hop Kubra contract.
+  live:
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: init a throwaway signing key
+        run: node index.cjs init
+      - name: collect
+        run: node index.cjs collect
+      - name: verify the chain it just wrote
+        run: node index.cjs verify
+      - name: coverage
+        run: node index.cjs coverage
+      - name: export
+        run: node index.cjs export --out /tmp/dataset
+      - name: TAMPER GATE - an edited live row must not verify
+        run: node .github/tamper.cjs

@@ -1,0 +1,865 @@
+{
+  "generated_utc": "2026-12-05T01:34:00.580Z",
+  "summary": {
+    "candidates": 60,
+    "readable": 30,
+    "unreadable": 30,
+    "by_vendor": {
+      "kubra_stormcenter": 16,
+      "UNKNOWN_VENDOR": 9,
+      "esri_arcgis": 2,
+      "google_maps": 2,
+      "mapbox": 1
+    },
+    "unreadable_by_reason": {
+      "HTTP_404": 7,
+      "HTTP_403": 6,
+      "CURL_EXIT_6": 12,
+      "CURL_EXIT_28": 4,
+      "CURL_EXIT_92": 1
+    },
+    "kubra_of_readable": "16/30",
+    "kubra_utilities": [
+      "Dominion Energy VA",
+      "Georgia Power",
+      "Alabama Power",
+      "Mississippi Power",
+      "Ameren Illinois",
+      "AEP Ohio",
+      "AEP Texas",
+      "Oncor",
+      "Austin Energy",
+      "CPS Energy",
+      "Oklahoma Gas & Electric",
+      "Evergy",
+      "Dominion Energy SC",
+      "Appalachian Power",
+      "JEA",
+      "Southwestern Electric"
+    ],
+    "caveat": "kubra_of_readable is a share of READABLE PAGES ONLY. Unreadable pages are not evidence of absence. PATTERN-provenance rows that 404 mean our URL guess was wrong, not that the utility has no outage map. This is not a census of US utilities; it is a census of this candidate list."
+  },
+  "rows": [
+    {
+      "utility": "Dominion Energy VA",
+      "states": "VA,NC",
+      "url": "https://outagemap.dominionenergy.com/",
+      "provenance": "KNOWN",
+      "http_status": 200,
+      "final_url": "https://outagemap.dominionenergy.com/",
+      "bytes": 1839,
+      "readable": true,
+      "vendor_hits": [
+        {
+          "vendor": "kubra_stormcenter",
+          "markers": [
+            "kubra.io",
+            "BOOTSTRAP_CONFIG"
+          ]
+        }
+      ],
+      "vendor": "kubra_stormcenter"
+    },
+    {
+      "utility": "Georgia Power",
+      "states": "GA",
+      "url": "https://outagemap.georgiapower.com/",
+      "provenance": "KNOWN",
+      "http_status": 200,
+      "final_url": "https://outagemap.georgiapower.com/",
+      "bytes": 1999,
+      "readable": true,
+      "vendor_hits": [
+        {
+          "vendor": "kubra_stormcenter",
+          "markers": [
+            "kubra.io",
+            "BOOTSTRAP_CONFIG"
+          ]
+        }
+      ],
+      "vendor": "kubra_stormcenter"
+    },
+    {
+      "utility": "Salt River Project",
+      "states": "AZ",
+      "url": "https://myaccount.srpnet.com/power/outages/map",
+      "provenance": "KNOWN",
+      "http_status": 200,
+      "final_url": "https://myaccount.srpnet.com/power/outages/map",
+      "bytes": 4248,
+      "readable": true,
+      "vendor_hits": [],
+      "vendor": "UNKNOWN_VENDOR"
+    },
+    {
+      "utility": "Arizona Public Service",
+      "states": "AZ",
+      "url": "https://www.aps.com/en/Outages/Outage-Map",
+      "provenance": "KNOWN",
+      "http_status": 404,
+      "final_url": "https://www.aps.com/en/Outages/Outage-Map",
+      "bytes": 109204,
+      "readable": false,
+      "reason": "HTTP_404"
+    },
+    {
+      "utility": "Alabama Power",
+      "states": "AL",
+      "url": "https://outagemap.alabamapower.com/",
+      "provenance": "PATTERN",
+      "http_status": 200,
+      "final_url": "https://outagemap.alabamapower.com/",
+      "bytes": 1999,
+      "readable": true,
+      "vendor_hits": [
+        {
+          "vendor": "kubra_stormcenter",
+          "markers": [
+            "kubra.io",
+            "BOOTSTRAP_CONFIG"
+          ]
+        }
+      ],
+      "vendor": "kubra_stormcenter"
+    },
+    {
+      "utility": "Mississippi Power",
+      "states": "MS",
+      "url": "https://outagemap.mississippipower.com/",
+      "provenance": "PATTERN",
+      "http_status": 200,
+      "final_url": "https://outagemap.mississippipower.com/",
+      "bytes": 2012,
+      "readable": true,
+      "vendor_hits": [
+        {
+          "vendor": "kubra_stormcenter",
+          "markers": [
+            "kubra.io",
+            "BOOTSTRAP_CONFIG"
+          ]
+        }
+      ],
+      "vendor": "kubra_stormcenter"
+    },
+    {
+      "utility": "Duke Energy",
+      "states": "NC,SC",
+      "url": "https://outagemap.duke-energy.com/",
+      "provenance": "KNOWN",
+      "http_status": 403,
+      "final_url": "https://outagemap.duke-energy.com/",
+      "bytes": 381,
+      "readable": false,
+      "reason": "HTTP_403"
+    },
+    {
+      "utility": "Florida Power & Light",
+      "states": "FL",
+      "url": "https://www.fpl.com/outage/map.html",
+      "provenance": "KNOWN",
+      "http_status": 404,
+      "final_url": "https://www.fpl.com/outage/map.html",
+      "bytes": 21157,
+      "readable": false,
+      "reason": "HTTP_404"
+    },
+    {
+      "utility": "Tampa Electric",
+      "states": "FL",
+      "url": "https://outage.tampaelectric.com/",
+      "provenance": "PATTERN",
+      "readable": false,
+      "reason": "CURL_EXIT_6",
+      "detail": "curl: (6) Could not resolve host: outage.tampaelectric.com\ncurl: (6) Could not resolve host: outage.tampaelectric.com"
+    },
+    {
+      "utility": "Duke Energy Florida",
+      "states": "FL",
+      "url": "https://outagemap.duke-energyflorida.com/",
+      "provenance": "PATTERN",
+      "readable": false,
+      "reason": "CURL_EXIT_6",
+      "detail": "curl: (6) Could not resolve host: outagemap.duke-energyflorida.com\ncurl: (6) Could not resolve host: outagemap.duke-energyflorida.com"
+    },
+    {
+      "utility": "Consumers Energy",
+      "states": "MI",
+      "url": "https://www.consumersenergy.com/outage-center/outage-map",
+      "provenance": "KNOWN",
+      "http_status": 404,
+      "final_url": "https://www.consumersenergy.com/404-error-page?item=%2Foutage-center%2Foutage-map&user=extranet%5CAnonymous&site=website",
+      "bytes": 60613,
+      "readable": false,
+      "reason": "HTTP_404"
+    },
+    {
+      "utility": "DTE Energy",
+      "states": "MI",
+      "url": "https://outage.dteenergy.com/",
+      "provenance": "KNOWN",
+      "http_status": 200,
+      "final_url": "https://outage.dteenergy.com/",
+      "bytes": 7153,
+      "readable": true,
+      "vendor_hits": [],
+      "vendor": "UNKNOWN_VENDOR"
+    },
+    {
+      "utility": "Commonwealth Edison",
+      "states": "IL",
+      "url": "https://www.comed.com/outage-map",
+      "provenance": "KNOWN",
+      "http_status": 200,
+      "final_url": "https://www.comed.com/outage-map",
+      "bytes": 2963,
+      "readable": true,
+      "vendor_hits": [],
+      "vendor": "UNKNOWN_VENDOR"
+    },
+    {
+      "utility": "Ameren Illinois",
+      "states": "IL",
+      "url": "https://outagemap.ameren.com/",
+      "provenance": "PATTERN",
+      "http_status": 200,
+      "final_url": "https://outagemap.ameren.com/",
+      "bytes": 1868,
+      "readable": true,
+      "vendor_hits": [
+        {
+          "vendor": "kubra_stormcenter",
+          "markers": [
+            "kubra.io",
+            "BOOTSTRAP_CONFIG"
+          ]
+        }
+      ],
+      "vendor": "kubra_stormcenter"
+    },
+    {
+      "utility": "Xcel Energy",
+      "states": "MN,CO",
+      "url": "https://www.xcelenergy.com/outages",
+      "provenance": "KNOWN",
+      "http_status": 200,
+      "final_url": "https://my.xcelenergy.com/s/outage-safety",
+      "bytes": 447221,
+      "readable": true,
+      "vendor_hits": [
+        {
+          "vendor": "esri_arcgis",
+          "markers": [
+            "arcgis.com"
+          ]
+        }
+      ],
+      "vendor": "esri_arcgis"
+    },
+    {
+      "utility": "PG&E",
+      "states": "CA",
+      "url": "https://pgealerts.alerts.pge.com/outage-center/",
+      "provenance": "KNOWN",
+      "http_status": 404,
+      "final_url": "https://pgealerts.alerts.pge.com/outage-center/",
+      "bytes": 1230,
+      "readable": false,
+      "reason": "HTTP_404"
+    },
+    {
+      "utility": "Southern California Edison",
+      "states": "CA",
+      "url": "https://www.sce.com/outage-center/outage-information",
+      "provenance": "KNOWN",
+      "http_status": 200,
+      "final_url": "https://www.sce.com/outages-safety/outage-preparedness/outage-types",
+      "bytes": 230698,
+      "readable": true,
+      "vendor_hits": [
+        {
+          "vendor": "esri_arcgis",
+          "markers": [
+            "arcgis.com",
+            "ArcGIS"
+          ]
+        }
+      ],
+      "vendor": "esri_arcgis"
+    },
+    {
+      "utility": "San Diego Gas & Electric",
+      "states": "CA",
+      "url": "https://www.sdge.com/residential/customer-service/outage-center/outage-map",
+      "provenance": "KNOWN",
+      "http_status": 403,
+      "final_url": "https://www.sdge.com/residential/customer-service/outage-center/outage-map",
+      "bytes": 4562,
+      "readable": false,
+      "reason": "HTTP_403"
+    },
+    {
+      "utility": "Public Service E&G",
+      "states": "NJ",
+      "url": "https://nj.myaccount.pseg.com/outagecenter",
+      "provenance": "KNOWN",
+      "http_status": 403,
+      "final_url": "https://nj.myaccount.pseg.com/outagecenter",
+      "bytes": 1484,
+      "readable": false,
+      "reason": "HTTP_403"
+    },
+    {
+      "utility": "Con Edison",
+      "states": "NY",
+      "url": "https://apps.coned.com/stormcenter_external/default.html",
+      "provenance": "KNOWN",
+      "readable": false,
+      "reason": "CURL_EXIT_28",
+      "detail": "curl: (28) Connection timed out after 25002 milliseconds"
+    },
+    {
+      "utility": "National Grid NY",
+      "states": "NY,MA",
+      "url": "https://outagemap.nationalgridus.com/",
+      "provenance": "PATTERN",
+      "readable": false,
+      "reason": "CURL_EXIT_6",
+      "detail": "curl: (6) Could not resolve host: outagemap.nationalgridus.com\ncurl: (6) Could not resolve host: outagemap.nationalgridus.com"
+    },
+    {
+      "utility": "Eversource",
+      "states": "CT,MA",
+      "url": "https://outagemap.eversource.com/",
+      "provenance": "PATTERN",
+      "http_status": 200,
+      "final_url": "https://outagemap.eversource.com/",
+      "bytes": 183,
+      "readable": true,
+      "vendor_hits": [],
+      "vendor": "UNKNOWN_VENDOR"
+    },
+    {
+      "utility": "PPL Electric",
+      "states": "PA",
+      "url": "https://outagemap.pplelectric.com/",
+      "provenance": "PATTERN",
+      "readable": false,
+      "reason": "CURL_EXIT_28",
+      "detail": "curl: (28) Connection timed out after 25002 milliseconds"
+    },
+    {
+      "utility": "PECO",
+      "states": "PA",
+      "url": "https://www.peco.com/outage-map",
+      "provenance": "KNOWN",
+      "http_status": 200,
+      "final_url": "https://www.peco.com/outage-map",
+      "bytes": 2963,
+      "readable": true,
+      "vendor_hits": [],
+      "vendor": "UNKNOWN_VENDOR"
+    },
+    {
+      "utility": "FirstEnergy",
+      "states": "OH,PA",
+      "url": "https://outages.firstenergycorp.com/",
+      "provenance": "KNOWN",
+      "http_status": 200,
+      "final_url": "https://www.firstenergycorp.com/outages_help.html",
+      "bytes": 75670,
+      "readable": true,
+      "vendor_hits": [],
+      "vendor": "UNKNOWN_VENDOR"
+    },
+    {
+      "utility": "AEP Ohio",
+      "states": "OH",
+      "url": "https://outagemap.aepohio.com/",
+      "provenance": "PATTERN",
+      "http_status": 200,
+      "final_url": "https://outagemap.aepohio.com/",
+      "bytes": 1860,
+      "readable": true,
+      "vendor_hits": [
+        {
+          "vendor": "kubra_stormcenter",
+          "markers": [
+            "kubra.io",
+            "BOOTSTRAP_CONFIG"
+          ]
+        }
+      ],
+      "vendor": "kubra_stormcenter"
+    },
+    {
+      "utility": "AEP Texas",
+      "states": "TX",
+      "url": "https://outagemap.aeptexas.com/",
+      "provenance": "PATTERN",
+      "http_status": 200,
+      "final_url": "https://outagemap.aeptexas.com/",
+      "bytes": 1861,
+      "readable": true,
+      "vendor_hits": [
+        {
+          "vendor": "kubra_stormcenter",
+          "markers": [
+            "kubra.io",
+            "BOOTSTRAP_CONFIG"
+          ]
+        }
+      ],
+      "vendor": "kubra_stormcenter"
+    },
+    {
+      "utility": "Oncor",
+      "states": "TX",
+      "url": "https://stormcenter.oncor.com/",
+      "provenance": "KNOWN",
+      "http_status": 200,
+      "final_url": "https://stormcenter.oncor.com/",
+      "bytes": 1867,
+      "readable": true,
+      "vendor_hits": [
+        {
+          "vendor": "kubra_stormcenter",
+          "markers": [
+            "kubra.io",
+            "BOOTSTRAP_CONFIG",
+            "stormcenter"
+          ]
+        }
+      ],
+      "vendor": "kubra_stormcenter"
+    },
+    {
+      "utility": "CenterPoint Energy",
+      "states": "TX",
+      "url": "https://tracker.centerpointenergy.com/",
+      "provenance": "KNOWN",
+      "http_status": 404,
+      "final_url": "https://tracker.centerpointenergy.com/",
+      "bytes": 10303,
+      "readable": false,
+      "reason": "HTTP_404"
+    },
+    {
+      "utility": "Austin Energy",
+      "states": "TX",
+      "url": "https://outagemap.austinenergy.com/",
+      "provenance": "PATTERN",
+      "http_status": 200,
+      "final_url": "https://outagemap.austinenergy.com/",
+      "bytes": 1862,
+      "readable": true,
+      "vendor_hits": [
+        {
+          "vendor": "kubra_stormcenter",
+          "markers": [
+            "kubra.io",
+            "BOOTSTRAP_CONFIG"
+          ]
+        }
+      ],
+      "vendor": "kubra_stormcenter"
+    },
+    {
+      "utility": "CPS Energy",
+      "states": "TX",
+      "url": "https://outagemap.cpsenergy.com/",
+      "provenance": "PATTERN",
+      "http_status": 200,
+      "final_url": "https://outagemap.cpsenergy.com/",
+      "bytes": 1860,
+      "readable": true,
+      "vendor_hits": [
+        {
+          "vendor": "kubra_stormcenter",
+          "markers": [
+            "kubra.io",
+            "BOOTSTRAP_CONFIG"
+          ]
+        }
+      ],
+      "vendor": "kubra_stormcenter"
+    },
+    {
+      "utility": "Entergy",
+      "states": "LA,AR",
+      "url": "https://www.entergy.com/outages/",
+      "provenance": "KNOWN",
+      "http_status": 403,
+      "final_url": "https://www.entergy.com/outages/",
+      "bytes": 548,
+      "readable": false,
+      "reason": "HTTP_403"
+    },
+    {
+      "utility": "Oklahoma Gas & Electric",
+      "states": "OK",
+      "url": "https://www.oge.com/outages",
+      "provenance": "KNOWN",
+      "http_status": 200,
+      "final_url": "https://www.oge.com/web/portal/label_ord/outages/report-outage/outage-center",
+      "bytes": 282807,
+      "readable": true,
+      "vendor_hits": [
+        {
+          "vendor": "kubra_stormcenter",
+          "markers": [
+            "kubra.io",
+            "stormcenter"
+          ]
+        }
+      ],
+      "vendor": "kubra_stormcenter"
+    },
+    {
+      "utility": "Evergy",
+      "states": "KS,MO",
+      "url": "https://outagemap.evergy.com/",
+      "provenance": "PATTERN",
+      "http_status": 200,
+      "final_url": "https://outagemap.evergy.com/",
+      "bytes": 1897,
+      "readable": true,
+      "vendor_hits": [
+        {
+          "vendor": "kubra_stormcenter",
+          "markers": [
+            "kubra.io",
+            "BOOTSTRAP_CONFIG"
+          ]
+        }
+      ],
+      "vendor": "kubra_stormcenter"
+    },
+    {
+      "utility": "Puget Sound Energy",
+      "states": "WA",
+      "url": "https://www.pse.com/outage/outage-map",
+      "provenance": "KNOWN",
+      "http_status": 200,
+      "final_url": "https://www.pse.com/outage/outage-map",
+      "bytes": 181736,
+      "readable": true,
+      "vendor_hits": [
+        {
+          "vendor": "google_maps",
+          "markers": [
+            "maps.googleapis.com"
+          ]
+        }
+      ],
+      "vendor": "google_maps"
+    },
+    {
+      "utility": "Portland General",
+      "states": "OR",
+      "url": "https://portlandgeneral.com/outages/outage-map",
+      "provenance": "KNOWN",
+      "http_status": 404,
+      "final_url": "https://portlandgeneral.com/outages/outage-map",
+      "bytes": 271768,
+      "readable": false,
+      "reason": "HTTP_404"
+    },
+    {
+      "utility": "Pacific Power",
+      "states": "OR,UT",
+      "url": "https://outagemap.pacificpower.net/",
+      "provenance": "PATTERN",
+      "readable": false,
+      "reason": "CURL_EXIT_6",
+      "detail": "curl: (6) Could not resolve host: outagemap.pacificpower.net\ncurl: (6) Could not resolve host: outagemap.pacificpower.net"
+    },
+    {
+      "utility": "Rocky Mountain Power",
+      "states": "UT,WY",
+      "url": "https://outagemap.rockymountainpower.net/",
+      "provenance": "PATTERN",
+      "readable": false,
+      "reason": "CURL_EXIT_6",
+      "detail": "curl: (6) Could not resolve host: outagemap.rockymountainpower.net\ncurl: (6) Could not resolve host: outagemap.rockymountainpower.net"
+    },
+    {
+      "utility": "NV Energy",
+      "states": "NV",
+      "url": "https://www.nvenergy.com/outages",
+      "provenance": "KNOWN",
+      "http_status": 200,
+      "final_url": "https://www.nvenergy.com/outages",
+      "bytes": 26777,
+      "readable": true,
+      "vendor_hits": [
+        {
+          "vendor": "google_maps",
+          "markers": [
+            "maps.googleapis.com"
+          ]
+        }
+      ],
+      "vendor": "google_maps"
+    },
+    {
+      "utility": "Tucson Electric Power",
+      "states": "AZ",
+      "url": "https://outagemap.tep.com/",
+      "provenance": "PATTERN",
+      "readable": false,
+      "reason": "CURL_EXIT_6",
+      "detail": "curl: (6) Could not resolve host: outagemap.tep.com\ncurl: (6) Could not resolve host: outagemap.tep.com"
+    },
+    {
+      "utility": "Baltimore Gas & Electric",
+      "states": "MD",
+      "url": "https://www.bge.com/outage-map",
+      "provenance": "KNOWN",
+      "http_status": 200,
+      "final_url": "https://www.bge.com/outage-map",
+      "bytes": 2963,
+      "readable": true,
+      "vendor_hits": [],
+      "vendor": "UNKNOWN_VENDOR"
+    },
+    {
+      "utility": "Pepco",
+      "states": "DC,MD",
+      "url": "https://www.pepco.com/outage-map",
+      "provenance": "KNOWN",
+      "http_status": 200,
+      "final_url": "https://www.pepco.com/outage-map",
+      "bytes": 2963,
+      "readable": true,
+      "vendor_hits": [],
+      "vendor": "UNKNOWN_VENDOR"
+    },
+    {
+      "utility": "Dominion Energy SC",
+      "states": "SC",
+      "url": "https://outagemap.dominionenergysc.com/",
+      "provenance": "PATTERN",
+      "http_status": 200,
+      "final_url": "https://outagemap.dominionenergysc.com/",
+      "bytes": 1876,
+      "readable": true,
+      "vendor_hits": [
+        {
+          "vendor": "kubra_stormcenter",
+          "markers": [
+            "kubra.io",
+            "BOOTSTRAP_CONFIG"
+          ]
+        }
+      ],
+      "vendor": "kubra_stormcenter"
+    },
+    {
+      "utility": "Santee Cooper",
+      "states": "SC",
+      "url": "https://outagemap.santeecooper.com/",
+      "provenance": "PATTERN",
+      "readable": false,
+      "reason": "CURL_EXIT_6",
+      "detail": "curl: (6) Could not resolve host: outagemap.santeecooper.com\ncurl: (6) Could not resolve host: outagemap.santeecooper.com"
+    },
+    {
+      "utility": "Tennessee Valley Auth",
+      "states": "TN",
+      "url": "https://www.tva.com/power-outages",
+      "provenance": "PATTERN",
+      "http_status": 403,
+      "final_url": "https://www.tva.com/power-outages",
+      "bytes": 5225,
+      "readable": false,
+      "reason": "HTTP_403"
+    },
+    {
+      "utility": "Nashville Electric",
+      "states": "TN",
+      "url": "https://outagemap.nespower.com/",
+      "provenance": "PATTERN",
+      "readable": false,
+      "reason": "CURL_EXIT_28",
+      "detail": "curl: (28) Connection timed out after 25002 milliseconds"
+    },
+    {
+      "utility": "Appalachian Power",
+      "states": "WV,VA",
+      "url": "https://outagemap.appalachianpower.com/",
+      "provenance": "PATTERN",
+      "http_status": 200,
+      "final_url": "https://outagemap.appalachianpower.com/",
+      "bytes": 1856,
+      "readable": true,
+      "vendor_hits": [
+        {
+          "vendor": "kubra_stormcenter",
+          "markers": [
+            "kubra.io",
+            "BOOTSTRAP_CONFIG"
+          ]
+        }
+      ],
+      "vendor": "kubra_stormcenter"
+    },
+    {
+      "utility": "Louisville G&E",
+      "states": "KY",
+      "url": "https://outagemap.lge-ku.com/",
+      "provenance": "PATTERN",
+      "readable": false,
+      "reason": "CURL_EXIT_6",
+      "detail": "curl: (6) Could not resolve host: outagemap.lge-ku.com\ncurl: (6) Could not resolve host: outagemap.lge-ku.com"
+    },
+    {
+      "utility": "Alliant Energy",
+      "states": "IA,WI",
+      "url": "https://outagemap.alliantenergy.com/",
+      "provenance": "PATTERN",
+      "readable": false,
+      "reason": "CURL_EXIT_6",
+      "detail": "curl: (6) Could not resolve host: outagemap.alliantenergy.com\ncurl: (6) Could not resolve host: outagemap.alliantenergy.com"
+    },
+    {
+      "utility": "We Energies",
+      "states": "WI",
+      "url": "https://www.we-energies.com/outages/outage-map",
+      "provenance": "KNOWN",
+      "http_status": 200,
+      "final_url": "https://www.we-energies.com/safety/emergency",
+      "bytes": 28997,
+      "readable": true,
+      "vendor_hits": [],
+      "vendor": "UNKNOWN_VENDOR"
+    },
+    {
+      "utility": "MidAmerican Energy",
+      "states": "IA",
+      "url": "https://outagemap.midamericanenergy.com/",
+      "provenance": "PATTERN",
+      "readable": false,
+      "reason": "CURL_EXIT_6",
+      "detail": "curl: (6) Could not resolve host: outagemap.midamericanenergy.com\ncurl: (6) Could not resolve host: outagemap.midamericanenergy.com"
+    },
+    {
+      "utility": "Omaha Public Power",
+      "states": "NE",
+      "url": "https://outagemap.oppd.com/",
+      "provenance": "PATTERN",
+      "readable": false,
+      "reason": "CURL_EXIT_6",
+      "detail": "curl: (6) Could not resolve host: outagemap.oppd.com\ncurl: (6) Could not resolve host: outagemap.oppd.com"
+    },
+    {
+      "utility": "Hawaiian Electric",
+      "states": "HI",
+      "url": "https://www.hawaiianelectric.com/outage-center",
+      "provenance": "KNOWN",
+      "http_status": 404,
+      "final_url": "https://www.hawaiianelectric.com/outage-center",
+      "bytes": 84924,
+      "readable": false,
+      "reason": "HTTP_404"
+    },
+    {
+      "utility": "Green Mountain Power",
+      "states": "VT",
+      "url": "https://outages.greenmountainpower.com/",
+      "provenance": "PATTERN",
+      "http_status": 200,
+      "final_url": "https://greenmountainpower.com/outages/",
+      "bytes": 36288,
+      "readable": true,
+      "vendor_hits": [
+        {
+          "vendor": "mapbox",
+          "markers": [
+            "mapbox-gl"
+          ]
+        }
+      ],
+      "vendor": "mapbox"
+    },
+    {
+      "utility": "Central Maine Power",
+      "states": "ME",
+      "url": "https://www.cmpco.com/outages",
+      "provenance": "PATTERN",
+      "readable": false,
+      "reason": "CURL_EXIT_92",
+      "detail": "curl: (92) HTTP/2 stream 1 was not closed cleanly: INTERNAL_ERROR (err 2)"
+    },
+    {
+      "utility": "Public Service NM",
+      "states": "NM",
+      "url": "https://www.pnm.com/outage-center",
+      "provenance": "PATTERN",
+      "readable": false,
+      "reason": "CURL_EXIT_28",
+      "detail": "curl: (28) Connection timed out after 25002 milliseconds"
+    },
+    {
+      "utility": "JEA",
+      "states": "FL",
+      "url": "https://outagemap.jea.com/",
+      "provenance": "PATTERN",
+      "http_status": 200,
+      "final_url": "https://outagemap.jea.com/",
+      "bytes": 1855,
+      "readable": true,
+      "vendor_hits": [
+        {
+          "vendor": "kubra_stormcenter",
+          "markers": [
+            "kubra.io",
+            "BOOTSTRAP_CONFIG"
+          ]
+        }
+      ],
+      "vendor": "kubra_stormcenter"
+    },
+    {
+      "utility": "Seminole Electric",
+      "states": "FL",
+      "url": "https://outagemap.seminole-electric.com/",
+      "provenance": "PATTERN",
+      "http_status": 403,
+      "final_url": "https://outagemap.seminole-electric.com/",
+      "bytes": 1405,
+      "readable": false,
+      "reason": "HTTP_403"
+    },
+    {
+      "utility": "Cleco",
+      "states": "LA",
+      "url": "https://outagemap.cleco.com/",
+      "provenance": "PATTERN",
+      "readable": false,
+      "reason": "CURL_EXIT_6",
+      "detail": "curl: (6) Could not resolve host: outagemap.cleco.com\ncurl: (6) Could not resolve host: outagemap.cleco.com"
+    },
+    {
+      "utility": "Southwestern Electric",
+      "states": "AR,TX",
+      "url": "https://outagemap.swepco.com/",
+      "provenance": "PATTERN",
+      "http_status": 200,
+      "final_url": "https://outagemap.swepco.com/",
+      "bytes": 1858,
+      "readable": true,
+      "vendor_hits": [
+        {
+          "vendor": "kubra_stormcenter",
+          "markers": [
+            "kubra.io",
+            "BOOTSTRAP_CONFIG"
+          ]
+        }
+      ],
+      "vendor": "kubra_stormcenter"
+    }
+  ]
+}

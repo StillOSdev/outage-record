@@ -1,0 +1,107 @@
+{
+  "note": "Kubra entries were discovered by probe, not assumed. map_url is where BOOTSTRAP_CONFIG was actually observed. Adding a utility on this platform costs one entry here and no code.",
+  "utilities": [
+    {
+      "utility": "Dominion Energy VA",
+      "states": "VA,NC",
+      "adapter": "kubra",
+      "map_url": "https://outagemap.dominionenergy.com/"
+    },
+    {
+      "utility": "Georgia Power",
+      "states": "GA",
+      "adapter": "kubra",
+      "map_url": "https://outagemap.georgiapower.com/"
+    },
+    {
+      "utility": "Alabama Power",
+      "states": "AL",
+      "adapter": "kubra",
+      "map_url": "https://outagemap.alabamapower.com/"
+    },
+    {
+      "utility": "Mississippi Power",
+      "states": "MS",
+      "adapter": "kubra",
+      "map_url": "https://outagemap.mississippipower.com/"
+    },
+    {
+      "utility": "Ameren Illinois",
+      "states": "IL",
+      "adapter": "kubra",
+      "map_url": "https://outagemap.ameren.com/"
+    },
+    {
+      "utility": "AEP Ohio",
+      "states": "OH",
+      "adapter": "kubra",
+      "map_url": "https://outagemap.aepohio.com/"
+    },
+    {
+      "utility": "AEP Texas",
+      "states": "TX",
+      "adapter": "kubra",
+      "map_url": "https://outagemap.aeptexas.com/"
+    },
+    {
+      "utility": "Oncor",
+      "states": "TX",
+      "adapter": "kubra",
+      "map_url": "https://stormcenter.oncor.com/"
+    },
+    {
+      "utility": "Austin Energy",
+      "states": "TX",
+      "adapter": "kubra",
+      "map_url": "https://outagemap.austinenergy.com/"
+    },
+    {
+      "utility": "CPS Energy",
+      "states": "TX",
+      "adapter": "kubra",
+      "map_url": "https://outagemap.cpsenergy.com/"
+    },
+    {
+      "utility": "Oklahoma Gas & Electric",
+      "states": "OK",
+      "adapter": "kubra",
+      "map_url": "https://www.oge.com/web/portal/label_ord/outages/report-outage/outage-center"
+    },
+    {
+      "utility": "Evergy",
+      "states": "KS,MO",
+      "adapter": "kubra",
+      "map_url": "https://outagemap.evergy.com/"
+    },
+    {
+      "utility": "Dominion Energy SC",
+      "states": "SC",
+      "adapter": "kubra",
+      "map_url": "https://outagemap.dominionenergysc.com/"
+    },
+    {
+      "utility": "Appalachian Power",
+      "states": "WV,VA",
+      "adapter": "kubra",
+      "map_url": "https://outagemap.appalachianpower.com/"
+    },
+    {
+      "utility": "JEA",
+      "states": "FL",
+      "adapter": "kubra",
+      "map_url": "https://outagemap.jea.com/"
+    },
+    {
+      "utility": "Southwestern Electric",
+      "states": "AR,TX",
+      "adapter": "kubra",
+      "map_url": "https://outagemap.swepco.com/"
+    },
+    {
+      "utility": "Salt River Project",
+      "states": "AZ",
+      "adapter": "srp",
+      "feed_url": "https://myaccount.srpnet.com/myaccountapi/api/outages/getall"
+    }
+  ]
+}
