@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this record, please cite it."
+authors:
+  - family-names: Still
+    given-names: Marcus
+    affiliation: Still OS Digital Holdings LLC
+    email: info@stillosdigitalholdings.com
+title: "Outage Record: a signed, hash-chained record of what US electric utility outage maps published"
+type: dataset
+license: MIT
+repository-code: https://github.com/StillOSdev/outage-record
+keywords:
+  - "outage"
+  - "electric utility"
+  - "open data"
+  - "provenance"
+  - "hash chain"
+  - "time series"
+  - "grid reliability"
+date-released: 2026-12-05
+version: 1.0.0
