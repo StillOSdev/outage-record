@@ -1,3 +1,5 @@
+[![OpenSSF Scorecard](https://api.securityscorecards.dev/projects/github.com/StillOSdev/outage-record/badge)](https://securityscorecards.dev/viewer/?uri=github.com/StillOSdev/outage-record)
+
 # outage-record
 
 **A signed, anchored record of what utility outage maps published — including
