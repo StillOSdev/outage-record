@@ -111,6 +111,24 @@
       "instance_id": "0f46457f-e3ee-473c-8040-d7da9e776ccb",
       "view_id": "2e108172-d24f-4c2b-ad49-23a3b1589688",
       "note": "Its map page carries no BOOTSTRAP_CONFIG - the ids are assembled at runtime - so they are pinned here from an observed stormcenters/<i>/views/<v> request. Hops 2-4 still run in full; a stale id fails at hop 2."
+    },
+    {
+      "utility": "PECO",
+      "states": "PA",
+      "adapter": "kubra",
+      "map_url": "https://www.peco.com/outages/experiencing-an-outage/outage-map",
+      "instance_id": "39e6d9f3-fdea-4539-848f-b8631945da6f",
+      "view_id": "789577bd-d2c6-42b8-af4b-b51ae6f52b6c",
+      "note": "Its map page carries no BOOTSTRAP_CONFIG - the ids are assembled at runtime - so they are pinned here from an observed stormcenters/<i>/views/<v> request. Hops 2-4 still run in full; a stale id fails at hop 2."
+    },
+    {
+      "utility": "Baltimore Gas & Electric",
+      "states": "MD",
+      "adapter": "kubra",
+      "map_url": "https://www.bge.com/outages/experiencing-an-outage/outage-map",
+      "instance_id": "3db5fd35-4a88-465f-8985-8db3eb760b61",
+      "view_id": "1b43510f-b947-437b-9879-c0bd8f6d7816",
+      "note": "Its map page carries no BOOTSTRAP_CONFIG - the ids are assembled at runtime - so they are pinned here from an observed stormcenters/<i>/views/<v> request. Hops 2-4 still run in full; a stale id fails at hop 2."
     }
   ]
 }

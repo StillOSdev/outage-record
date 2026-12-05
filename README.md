@@ -24,7 +24,7 @@ node index.cjs --self-test               94 self-tests, 27 negative controls
 **It is not the biggest outage dataset, and it is not first.**
 [PowerOutage.us](https://poweroutage.us) has been collecting this since 2017,
 covers 900+ utilities, and sells county- and city-level history at ten-minute
-resolution. This project tracks 18 configured utilities, 17 of which read. On
+resolution. This project tracks 20 configured utilities, 19 of which read. On
 coverage and on history depth it loses, and it will keep losing.
 
 An earlier draft of this README argued that the series did not exist. That was
